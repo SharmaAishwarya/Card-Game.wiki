@@ -6,18 +6,20 @@ The Customer does not want any type of rules for any particular card game implem
 
 ## Features
 ### Cards
-- Deck (All cards - 1 deck of standard playing cards, 2 decks?)
-- Piles (Shared discard pile/ draw pile vs Shared draw player discard)
-- Shuffle Randomize order
-- Hand/ player cards ()
-- View associated with Hands (can only see your type of card and not others)
+- Deck: All cards - 1 deck of standard playing cards, 2 decks
+- Piles: Shared discard pile/ draw pile vs Shared draw player discard
+- Shuffle: Way to randomize order
+- Player/Hand cards: Players should have certain number of cards from draw pile
+- View associated with Hands: can only see your type of card and not others
 ### Players
-- Views
-- Deal
-- Draw/Discard
-- trades
-- Pass
-- Constraints on hand
+- Board View: show number of cards each player has 
+- Users: Different Roles for Dearler/Player/Admin 
+- Deal: a way for the Dealer to distribute cards
+- Action: Draw/Discard - Players can put/ grab from sink piles
+- trades: Players can communicate/ swap cards according to rules
+- Rounds/ Turns: The Players can make moves during rounds which end when each player has made an action (Draw/discard) etc.
+- Pass: Players can choose to pass their turn (counts as actions)
+- Constraints on hand: how many cards the player can have at any given time - dynamic
 
 ## Process
 We will be doing Agile practices using pivotal tracker hold user stories and track our progress. The project will consist of 3- 2 week sprints with a final presentation during the final exam. 
