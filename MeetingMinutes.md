@@ -22,3 +22,10 @@
 
 - Went over project requirements
 
+# 10-29-2020 Zoom Meeting
+
+## Attended by:  Isha, Elias, Aishwarya, Zeeshan, Alfredo
+
+- Created Lo-Fi sketch for customer meeting Friday (10/30) 
+
+- Updated Features/ Project summary
