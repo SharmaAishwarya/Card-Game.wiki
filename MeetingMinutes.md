@@ -29,3 +29,5 @@
 - Created Lo-Fi sketch for customer meeting Friday (10/30) 
 
 - Updated Features/ Project summary
+
+- Added new constraints
