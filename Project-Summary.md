@@ -23,6 +23,6 @@ The Customer does not want any type of rules for any particular card game implem
 - Pass: Players can choose to pass their turn (counts as actions)
 - Constraints on hand: how many cards the player can have at any given time
 
-[Lofi](https://docs.google.com/document/d/1DXeuNGuYacj_cox-YBRZzSBYAvR9dR2CXJxldHJwin8/edit)
+[Lo-Fi sketch of board](https://docs.google.com/document/d/1DXeuNGuYacj_cox-YBRZzSBYAvR9dR2CXJxldHJwin8/edit)
 ## Process
 We will be doing Agile practices using pivotal tracker hold user stories and track our progress. The project will consist of 3- 2 week sprints with a final presentation during the final exam. 
