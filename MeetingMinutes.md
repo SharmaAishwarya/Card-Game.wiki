@@ -48,3 +48,10 @@
 - Added features to pivotal tracker
 
 - Added new constraints and descriptions on stories
+
+# 11-1-2020
+## Atended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
+
+- Talked about roles for this iteration: Scrum master - Elias, Gem master - Zeeshan, Product Owner- Aishwarya, Scribe - Isha
+- naming convention for forks: feature-Name_name-developer 
+- always make pull request before merging to master
