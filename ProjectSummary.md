@@ -62,3 +62,8 @@ Each user story will be picked up by a developer and move through different swim
 - Closed: The stories will be closed only when the respective module is well tested and has a high code coverage.
 
 The above-mentioned steps will provide us with a good process to go over each sprint for each user story in order to have a good product.
+
+## Deployment
+
+The final product will be deployed to Heroku and the link for the same will be added soon.
+
