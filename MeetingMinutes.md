@@ -63,3 +63,4 @@
 - Added user story template for acceptance criteria in pivotal tracker
 - Decided version for ruby
 - discussed database config and initial layout
+- Assigned User stories
