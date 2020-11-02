@@ -49,7 +49,7 @@ The review will be of our minimal viable product at the end of each sprint.
 
 ## Testing Plan
 To ensure a robust testing method we plan on using the principles of Behaviour and Test-Driven Development. 
-Also to ensure that our application is well tested we plan on achieving a code-coverage between 90-100%
+Also to ensure that our application is well tested we plan on achieving a code-coverage between 90-100%. To achieve this, we will be using capybara and cucumber for behavior driven development, and rspec for TDD.
 
 
 ## How we will go forward with the processes.
