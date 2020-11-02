@@ -1,4 +1,5 @@
 ## Pivotal Tracker
+This is how we keep track of our user stories.
 [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2474486)
 
 ## Description/Background
