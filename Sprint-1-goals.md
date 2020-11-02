@@ -1,5 +1,6 @@
 # Goals to achieve
-- Should have a signup page
+By the end of sprint_01, we plan on having or our website should have the following features:
+- Signup page
 - Login page
 - Basic Board view display
 - User database
