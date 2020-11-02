@@ -55,3 +55,10 @@
 - Talked about roles for this iteration: Scrum master - Elias, Gem master - Zeeshan, Product Owner- Aishwarya, Scribe - Isha
 - naming convention for forks: feature-Name_name-developer 
 - always make pull request before merging to master
+
+# 11-2-2020
+## Atended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
+
+- Updated ProjectSummary
+- Added user story template for acceptance criteria in pivotal tracker
+- Decided version for ruby
