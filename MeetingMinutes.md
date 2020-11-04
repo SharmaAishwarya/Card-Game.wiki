@@ -64,3 +64,9 @@
 - Decided version for ruby
 - discussed database config and initial layout
 - Assigned User stories
+
+# 11-3-2020
+## Atended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
+
+- Standup meeting talked about how far we have progressed in our stories
+- discussed about some more features
