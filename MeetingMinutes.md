@@ -70,3 +70,4 @@
 
 - Standup meeting talked about how far we have progressed in our stories
 - discussed about some more features
+- created git branches for features
