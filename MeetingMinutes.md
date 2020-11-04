@@ -71,3 +71,11 @@
 - Standup meeting talked about how far we have progressed in our stories
 - discussed about some more features
 - created git branches for features
+
+# 11-4-2020
+## Atended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
+
+- troubleshoot for some problems regarding DB
+- Discussion about continuous integration
+- Discussion about how far we have progressed in our stories
+ 
