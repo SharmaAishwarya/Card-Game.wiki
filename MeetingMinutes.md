@@ -50,14 +50,14 @@
 - Added new constraints and descriptions on stories
 
 # 11-1-2020
-## Atended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
+## Attended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
 
 - Talked about roles for this iteration: Scrum master - Elias, Gem master - Zeeshan, Product Owner- Aishwarya, Scribe - Isha
 - naming convention for forks: feature-Name_name-developer 
 - always make pull request before merging to master
 
 # 11-2-2020
-## Atended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
+## Attended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
 
 - Updated ProjectSummary
 - Added user story template for acceptance criteria in pivotal tracker
@@ -66,16 +66,23 @@
 - Assigned User stories
 
 # 11-3-2020
-## Atended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
+## Attended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
 
 - Standup meeting talked about how far we have progressed in our stories
 - discussed about some more features
 - created git branches for features
 
 # 11-4-2020
-## Atended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
+## Attended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
 
 - troubleshoot for some problems regarding DB
 - Discussion about continuous integration
 - Discussion about how far we have progressed in our stories
+
+# 11-5-2020
+## Attended by: Elias, Aishwarya, Zeeshan
+
+- talked about postman in regards to back-end testing without a viable front end.
+- Going to merge all branches friday - no exceptions
+- Creating the complete set of databases, resolved the issue with the User table.
  
