@@ -85,4 +85,12 @@
 - talked about postman in regards to back-end testing without a viable front end.
 - Going to merge all branches friday - no exceptions
 - Creating the complete set of databases, resolved the issue with the User table.
+
+# 11-6-2020
+## Attended by: Isha, Aishwarya, Zeeshan, Alfredo
+
+- Standup meeting for our progress
+- Game session database discussion
+
+
  
