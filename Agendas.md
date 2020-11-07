@@ -2,3 +2,10 @@
 - Assign stories to each person. 
 - Double-check user stories.
 - Additional topics relevant to project.
+
+## 11-7-2020 Scrum master - Elias
+- Status on each branch - testing TDD/BDD.
+- Merging must be complete by today!!!! Order of Merge Simple->Complex.
+- I want complete database merged with master by tommorow. START NEW BRANCH
+- Continuous integration: inefficient to run database commands for each new branch.
+- Heroku deployment tonight
