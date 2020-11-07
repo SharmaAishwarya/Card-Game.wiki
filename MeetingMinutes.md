@@ -87,13 +87,13 @@
 - Creating the complete set of databases, resolved the issue with the User table.
 
 # 11-6-2020
-## Attended by: Isha, Aishwarya, Zeeshan, Alfredo
+## Attended by: Isha,Elias, Aishwarya, Zeeshan, Alfredo
 
 - Standup meeting for our progress
 - Game session database discussion
 
 # 11-7-2020
-## Attended by: Isha, Aishwarya, Alfredo
+## Attended by: Isha,Elias, Aishwarya, Alfredo
 
 - Standup meeting for our progress
 - Merge all branches with all the tests tonight
