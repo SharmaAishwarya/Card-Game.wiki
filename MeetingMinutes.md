@@ -92,5 +92,11 @@
 - Standup meeting for our progress
 - Game session database discussion
 
+# 11-7-2020
+## Attended by: Isha, Aishwarya, Alfredo
+
+- Standup meeting for our progress
+- Merge all branches with all the tests tonight
+- Push on heroku tonight
 
  
