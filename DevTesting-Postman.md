@@ -7,6 +7,6 @@ It was pretty much like any other web application.
 
 ![Postman Body](https://drive.google.com/file/d/1cDuZ5NnOpWirlQJltEc7Y90iJgAJcmpq/view?usp=sharing)
 
-![Sending the request.](https://drive.google.com/file/d/1T7omMLT0_2XwOM-rjm9cW9Ln_l8UQhfh/view?usp=sharing)
+![Sending the request](https://drive.google.com/file/d/1T7omMLT0_2XwOM-rjm9cW9Ln_l8UQhfh/view?usp=sharing)
 
 I hope this helps anyone who does not have a front end ready yet but wants to see how the application end-point works even after having specs in ruby.
