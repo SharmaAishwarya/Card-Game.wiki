@@ -103,5 +103,5 @@
 ## Attended by: Isha,Elias, Aishwarya, Alfredo, Zeeshan
 
 - Standup meeting for our progress
-- 
+- Sprint 1 summary and all the deliverables were discussed
 
