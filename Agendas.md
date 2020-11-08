@@ -9,3 +9,11 @@
 - I want complete database merged with master by tommorow. START NEW BRANCH
 - Continuous integration: inefficient to run database commands for each new branch.
 - Heroku deployment tonight
+
+## 11-8-2020 Scrum master - Elias
+- Features
+- Stumbling blocks
+- new branch with steps for feature testing sign-up
+- close old sign up branch 
+- Full db still needs to be created
+- heroku deployment tonight
