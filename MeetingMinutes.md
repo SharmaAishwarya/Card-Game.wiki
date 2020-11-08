@@ -99,4 +99,9 @@
 - Merge all branches with all the tests tonight
 - Push on heroku tonight
 
- 
+# 11-8-2020
+## Attended by: Isha,Elias, Aishwarya, Alfredo, Zeeshan
+
+- Standup meeting for our progress
+- 
+
