@@ -16,5 +16,13 @@
 - When will we have a front end for login?
 - new branch with steps for feature testing sign-up
 - close old sign up branch 
+
+## 11-9-2020 Scrum master - Elias
+- Features
+- Stumbling blocks
+- Login Integration
+- Heroku Deployment
+- Test Coverage
+- Acceptance Testing
 - Full db still needs to be created
 - heroku deployment tonight
