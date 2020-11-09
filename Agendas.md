@@ -25,4 +25,4 @@
 - Test Coverage
 - Acceptance Testing
 - Full db still needs to be created
-- heroku deployment tonight
+- Adding to General a snapshot
