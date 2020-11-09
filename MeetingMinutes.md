@@ -105,3 +105,12 @@
 - Standup meeting for our progress
 - Sprint 1 summary and all the deliverables were discussed
 
+# 11-9-2020
+## Attended by: Isha,Elias, Aishwarya, Alfredo, Zeeshan
+
+- standup meeting for our progress
+- merged branches
+- sorted issues and conflicts
+
+
+
