@@ -26,3 +26,9 @@
 - Acceptance Testing
 - Full db still needs to be created
 - Adding to General a snapshot
+
+## 11-10-2020
+- next sprint
+- feature testing
+- heroku tag
+- merging final branches
