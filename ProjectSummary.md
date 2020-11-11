@@ -67,4 +67,5 @@ The above-mentioned steps will provide us with a good process to go over each sp
 ## Deployment
 
 The final product will be deployed to Heroku and the link for the same will be added soon.
+[Application Link](https://fall2020-team1-sprint1.herokuapp.com/)
 
