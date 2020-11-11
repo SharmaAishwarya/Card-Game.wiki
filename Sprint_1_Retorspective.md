@@ -57,12 +57,13 @@
 
 # What should we start doing
 - Asking for help early and often.
-- Reviewing PR's
+- Reviewing PR's before 00:00 each day.
+- Adding two reviewers to PR.
 - Start linking 
   - stories
   - proper messages
   - labels
-  - reviewers
- to Pull requests.
+  - reviewers to Pull requests.
+- Small and early complete features.
 
 
