@@ -2,22 +2,38 @@
 
 ## Attended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
 
-- What time to meet: 5PM workdays
+### Agenda 
+- Discussion on when to meet
+- What duration should the meeting be.
 
-- What to do for requirments
+### Content
+- We met for 1 hour from 5:00 PM to 6:00 PM.
+- Everyone suggested that the time to meet: 5PM to 6PM on MWF.
+- What to do for requirements.
+- Isha suggested that we all decide on requirements on our end and meet the next day.
 
 # 10-27-2020 Zoom meeting
 
 ## Attended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
 
-- Planned requirements
+### Agenda 
+- Planning requirements
+- Changed time to meet
 
-- Changed time to meet: 5PM MWF and 6PM TTH
+### Content
+- Meeting went on from 5:00 pm to 6:00 pm
+- We all discussed the requirements for the sprint.
+- Each person drafted their thoughts on a shared [google doc](https://docs.google.com/document/d/10QHPCXr1-Pmt8PwmZcDGLs4NBjVqyi-gODgDfoV4NMo/edit?usp=sharing)
+- After this Elias and Zeeshan created the Pivotal Tracker board.
+- The whole team was made familiar with the same in the meeting.
 
 # 10-28-2020 Zoom Meeting
 
 ## Attended by: Isha, Elias, Aishwarya, Zeeshan, Alfredo
 
+### Agenda 
+- 
+### Content
 - Created wiki page.
 
 - Went over project requirements
