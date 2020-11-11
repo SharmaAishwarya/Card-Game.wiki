@@ -12,7 +12,7 @@ We wanted to complete the base of our website in the sprint 1 by completing the 
 
 # Acceptance testing for the features
 
-
+![Acceptance Testing](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/AcceptanceTestingSprint1.png?token=AQXGL4HGIX24N7TFMUWKTQK7WSMHE)
 
 # Code Coverage
 ![Code Coverage](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/blob/main/images/codeCoverage.png)
