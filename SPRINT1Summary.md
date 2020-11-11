@@ -12,6 +12,8 @@ We wanted to complete the base of our website in the sprint 1 by completing the 
 
 # Acceptance testing for the features
 
+
+
 # Code Coverage
 ![Code Coverage](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/blob/main/images/codeCoverage.png)
 
