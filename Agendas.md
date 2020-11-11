@@ -28,6 +28,8 @@
 - Adding to General a snapshot
 
 ## 11-10-2020
+- sprint retrospective
+- next sprint
 - next sprint
 - feature testing
 - heroku tag
