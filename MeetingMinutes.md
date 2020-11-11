@@ -135,6 +135,12 @@
 - working on the blockers 
 -sprint 1 summary
 
+# 11-11-2020
+## Attended by: Isha,Elias, Aishwarya, Alfredo, Zeeshan
+## Duration: 22 minutes
+## Decided new roles
+- Scrum master - Aishwarya, Product Owner- Isha, Scribe - Alfredo
+## Ideas
+- Discussed game sharing feature
 
-
-
+- Assigned stories for everyone
