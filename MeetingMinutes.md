@@ -112,5 +112,13 @@
 - merged branches
 - sorted issues and conflicts
 
+# 11-10-2020
+## Attended by: Isha,Elias, Aishwarya, Alfredo, Zeeshan
+
+-acceptance testing discussion 
+- working on the blockers 
+-sprint 1 summary
+
+
 
 
