@@ -28,6 +28,7 @@
 - Adding to General a snapshot
 
 ## 11-10-2020
+- update wiki
 - feature testing
 - heroku tag
 - merging final branches
