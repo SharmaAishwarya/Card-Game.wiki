@@ -64,6 +64,9 @@ Each user story will be picked up by a developer and move through different swim
 
 The above-mentioned steps will provide us with a good process to go over each sprint for each user story in order to have a good product.
 
+## Frontend
+## Backend
+## Database
 ## Deployment
 
 The final product will be deployed to Heroku and the link for the same will be added soon.
