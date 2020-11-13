@@ -156,5 +156,5 @@ Elias: working on tests
 Isha: working on tests
 Zeeshan: Implmented create room feature, working on join room feature
 
-Discussed tables, possibility of using an enum in the cards table
-Discussed using object for deck vs using tables for deck
+- Discussed tables, possibility of using an enum in the cards table
+- Discussed using object for deck vs using tables for deck
