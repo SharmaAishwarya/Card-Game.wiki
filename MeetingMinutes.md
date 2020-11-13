@@ -144,3 +144,17 @@
 - Discussed game sharing feature
 
 - Assigned stories for everyone
+
+# 11-13-2020
+## Attended by: Isha, Elias, Aishwarya, Alfredo, Zeeshan
+## Duration: 24 minutes
+
+## Discussed everyone's status on their feature.
+Aishwarya: Created github issues from stories, working on tests
+Alfredo: working on tests
+Elias: working on tests
+Isha: working on tests
+Zeeshan: Implmented create room feature, working on join room feature
+
+Discussed tables, possibility of using an enum in the cards table
+Discussed using object for deck vs using tables for deck
