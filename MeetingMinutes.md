@@ -136,25 +136,26 @@
 -sprint 1 summary
 
 # 11-11-2020
-## Attended by: Isha,Elias, Aishwarya, Alfredo, Zeeshan
+## Attended by Isha,Elias, Aishwarya, Alfredo, Zeeshan
 ## Duration: 22 minutes
 ## Decided new roles
 - Scrum master - Aishwarya, Product Owner- Isha, Scribe - Alfredo
 ## Ideas
 - Discussed game sharing feature
-
 - Assigned stories for everyone
 
 # 11-13-2020
-## Attended by: Isha, Elias, Aishwarya, Alfredo, Zeeshan
-## Duration: 24 minutes
+### Attended by Isha, Elias, Aishwarya, Alfredo, Zeeshan
+### Duration: 24 minutes
+### Agenda: 
+Resource sharing on the back-end.
+### Discussed everyone's status on their feature.
+- Aishwarya: Created GitHub issues from stories, working on tests
+- Alfredo: working on tests
+- Elias: working on tests
+- Isha: working on tests
+- Zeeshan: Implemented create room feature, working on join room feature
 
-## Discussed everyone's status on their feature.
-Aishwarya: Created github issues from stories, working on tests
-Alfredo: working on tests
-Elias: working on tests
-Isha: working on tests
-Zeeshan: Implmented create room feature, working on join room feature
-
-- Discussed tables, possibility of using an enum in the cards table
-- Discussed using object for deck vs using tables for deck
+### Summary
+- Discussed tables, the possibility of using an enum in the cards table
+- Discussed using an object for deck vs using tables for deck
