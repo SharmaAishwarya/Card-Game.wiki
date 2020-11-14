@@ -65,7 +65,11 @@ Each user story will be picked up by a developer and move through different swim
 The above-mentioned steps will provide us with a good process to go over each sprint for each user story in order to have a good product.
 
 ## Frontend
+- Frontend is created with HTML and erb files. 
+- We currently have a green background as a board.
+
 ## Backend
+- 
 ## Database
 ## Deployment
 
