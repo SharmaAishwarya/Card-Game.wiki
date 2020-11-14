@@ -144,7 +144,7 @@
 - Discussed game sharing feature
 - Assigned stories for everyone
 
-# 11-13-2020
+# 11-12-2020
 ### Attended by Isha, Elias, Aishwarya, Alfredo, Zeeshan
 ### Duration: 24 minutes
 ### Agenda: 
@@ -159,3 +159,17 @@ Resource sharing on the back-end.
 ### Summary
 - Discussed tables, the possibility of using an enum in the cards table
 - Discussed using an object for deck vs using tables for deck
+
+# 11-13-2020
+### Attended by Isha, Elias, Aishwarya, Alfredo, Zeeshan
+### Duration: 25 minutes
+### Discussed everyone's status on their feature.
+- Aishwarya: Working on game feature
+- Alfredo: working on tests
+- Elias: working on tests
+- Isha: Working on tests
+- Zeeshan: Implemented join room feature, log out button
+### Summary
+- Discusses and shared resources on using an object vs table for deck.
+
+
