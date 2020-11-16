@@ -172,4 +172,15 @@ Resource sharing on the back-end.
 ### Summary
 - Discusses and shared resources on using an object vs table for deck.
 
+# 11-15-2020
+### Attended by Isha, Elias, Aishwarya, Alfredo, Zeeshan
+### Duration: 9 minutes
+### Discussed everyone's status on their feature.
+- Aishwarya: Working on showing decks on front end
+- Alfredo: working on see other players feature
+- Elias: created pull request for sign-out feature testing. Plans on working on card/hand
+- Isha: Working on front end for score
+- Zeeshan: Working on tests for room controller
+### Summary
+- Discussed card/deck
 
