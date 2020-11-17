@@ -184,3 +184,13 @@ Resource sharing on the back-end.
 ### Summary
 - Discussed card/deck
 
+# 11-16-2020
+### Attended by Isha, Elias, Aishwarya, Alfredo, Zeeshan
+### Duration: 90 minutes
+### Discussion:
+- Mainly focused on how to handle the cards/decks, how to store card and deck
+## Ideas:
+- Storing cards as hashes or comma separated strings.
+- Create table with user_id, card_id, and room_id 
+
+
