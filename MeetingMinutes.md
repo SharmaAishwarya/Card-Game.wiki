@@ -193,4 +193,11 @@ Resource sharing on the back-end.
 - Storing cards as hashes or comma separated strings.
 - Create table with user_id, card_id, and room_id 
 
-
+# 11-17-2020
+### Attended by Isha, Elias, Aishwarya, Alfredo, Zeeshan
+### Duration: 27 minutes
+### Discussion:
+- Midway/PR use comment
+- More pair programming over the next couple days
+- View that shows cards other plays have played
+- Remaining features for spring: Gameboard, draw, show hand, score, discard, show other players
