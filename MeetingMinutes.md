@@ -201,3 +201,29 @@ Resource sharing on the back-end.
 - More pair programming over the next couple days
 - View that shows cards other plays have played
 - Remaining features for spring: Gameboard, draw, show hand, score, discard, show other players
+
+
+# 11-18-2020
+### Attended By
+### Duration
+### Discussion
+#### Isha
+##### What I did
+##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+##### What will I do today
+#### Aishwarya
+##### What I did
+##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+##### What will I do today
+#### Zeeshan
+##### What I did
+##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+##### What will I do today
+#### Alfredo
+##### What I did
+##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+##### What will I do today
+#### Elias
+##### What I did
+##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+##### What will I do today
