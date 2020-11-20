@@ -71,6 +71,9 @@ The above-mentioned steps will provide us with a good process to go over each sp
 ## Backend
 - 
 ## Database
+- For the database, we all chose to have four tables as a whole.
+- The link below shows how our database structure is.
+[Database Link](https://drive.google.com/file/d/1VkKcj6N9_I3YaN2k79t7cVuAOmb2o-PX/view?usp=sharing)
 ## Deployment
 
 The final product will be deployed to Heroku and the link for the same will be added soon.
