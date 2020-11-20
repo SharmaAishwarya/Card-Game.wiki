@@ -209,8 +209,12 @@ Resource sharing on the back-end.
 - Code as a group to fix any issues that may arise in Game development
 #### Isha
 ##### What I did
+- Worked on score frontend
+- Created controller method
 ##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+- issues with post method
 ##### What will I do today
+- Figure out the blocker
 #### Aishwarya
 ##### What I did
 - Worked on creating methods to play with cards.
@@ -240,8 +244,11 @@ Resource sharing on the back-end.
 ### Discussion
 #### Isha
 ##### What I did
+- worked on post method
 ##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+- post method issues
 ##### What will I do today
+- pair program to figure out the issue.
 #### Aishwarya
 ##### What I did
 - Worked on creating a play_card method and wrote tests for it.
