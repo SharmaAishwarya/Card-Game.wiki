@@ -207,6 +207,32 @@ Resource sharing on the back-end.
 ### Duration: 3 hrs.
 ### Purpose:
 - Code as a group to fix any issues that may arise in Game development
+#### Isha
+##### What I did
+##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+##### What will I do today
+#### Aishwarya
+##### What I did
+- Worked on creating methods to play with cards.
+- Worked on creating a robust backend.
+- Pair Programmed with the team.
+##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+- A lot of merge issues were encountered. 
+- Some features were loosely tested.
+##### What will I do today
+- Figure out a way to write methods for cards.
+#### Zeeshan
+##### What I did
+##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+##### What will I do today
+#### Alfredo
+##### What I did
+##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+##### What will I do today
+#### Elias
+##### What I did
+##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+##### What will I do today
 
 # 11-19-2020
 ### Attended By Isha, Elias, Aishwarya, Alfredo, Zeeshan
@@ -219,6 +245,8 @@ Resource sharing on the back-end.
 #### Aishwarya
 ##### What I did
 - Worked on creating a play_card method and wrote tests for it.
+- Wrote Rspecs for drawing card method in users_controller.
+- Pair Programmed with the team.
 ##### What problems were encountered/Any other blockers which I faced and how I overcame them.
 - Didn't really have a blockage by anything. Mostly working out how to write step definitions.
 ##### What will I do today
