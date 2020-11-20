@@ -234,6 +234,8 @@ Resource sharing on the back-end.
 ##### What will I do today
 #### Elias
 ##### What I did
-
+Practically nothing. Looked at Aishwarya's pull request and approved it. Fixed bug in main that made it impossible to create a new room.
 ##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+I was having issues with implementing Room steps into my step definitions for bdd.
 ##### What will I do today
+Will create discard feature using the feature testing developed yesterday.
