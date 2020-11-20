@@ -202,9 +202,14 @@ Resource sharing on the back-end.
 - View that shows cards other plays have played
 - Remaining features for spring: Gameboard, draw, show hand, score, discard, show other players
 
+# 11-18-2020 Met in-person
+### Attended by Isha, Elias, Aishwarya, Alfredo, Zeeshan
+### Duration: 3 hrs.
+### Purpose:
+- Code as a group to fix any issues that may arise in Game development
 
-# 11-18-2020
-### Attended By
+# 11-19-2020
+### Attended By Isha, Elias, Aishwarya, Alfredo, Zeeshan
 ### Duration
 ### Discussion
 #### Isha
@@ -229,5 +234,6 @@ Resource sharing on the back-end.
 ##### What will I do today
 #### Elias
 ##### What I did
+
 ##### What problems were encountered/Any other blockers which I faced and how I overcame them.
 ##### What will I do today
