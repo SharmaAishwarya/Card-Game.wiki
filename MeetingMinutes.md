@@ -218,8 +218,11 @@ Resource sharing on the back-end.
 ##### What will I do today
 #### Aishwarya
 ##### What I did
+- Worked on creating a play_card method and wrote tests for it.
 ##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+- Didn't really have a blockage by anything. Mostly working out how to write step definitions.
 ##### What will I do today
+- Write Rspecs and feature tests.
 #### Zeeshan
 ##### What I did
 - Showed the played cards in the current room view on the frontend
