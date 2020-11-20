@@ -69,7 +69,9 @@ The above-mentioned steps will provide us with a good process to go over each sp
 - We currently have a green background as a board.
 
 ## Backend
-- 
+- We used ruby on rails on the backend.
+- Used convention over configuration to set up our models, views and controllers.
+- Our API can also be used and tested via postman.
 ## Database
 - For the database, we all chose to have four tables as a whole.
 - The link below shows how our database structure is.
