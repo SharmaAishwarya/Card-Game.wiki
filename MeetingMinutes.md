@@ -217,8 +217,12 @@ Resource sharing on the back-end.
 ##### What will I do today
 #### Zeeshan
 ##### What I did
+- Showed the played cards in the current room view on the frontend
+- Validation check for if user tries to draw from an empty deck
 ##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+- Had some problems with showing the tables side by side on front-end. Did some research and used container divs to place the tables properly
 ##### What will I do today
+- Work on testing to improve code coverage
 #### Alfredo
 ##### What I did
 ##### What problems were encountered/Any other blockers which I faced and how I overcame them.
