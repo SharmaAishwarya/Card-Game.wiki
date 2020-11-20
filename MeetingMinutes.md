@@ -268,8 +268,11 @@ Resource sharing on the back-end.
 - Work on testing to improve code coverage
 #### Alfredo
 ##### What I did
+- Started working on the step definitions
 ##### What problems were encountered/Any other blockers which I faced and how I overcame them.
+- No problems
 ##### What will I do today
+- Keep working on testing and merging main into my branch
 #### Elias
 ##### What I did
 Practically nothing. Looked at Aishwarya's pull request and approved it. Fixed bug in main that made it impossible to create a new room.
