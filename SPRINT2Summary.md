@@ -31,3 +31,6 @@ For this sprint, we plan on getting these stories completed.
 # MVP
 ![board](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/board.png?token=AQXGL4DC22I56QLPZO225HK7YHNCG)
 ![discard](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/discard_page.png?token=AQXGL4GM4TVPESXZSPLQCLS7YHNIY)
+
+# Deployed Link
+[Heroku](fall2020-team01-sprint2.herokuapp.com)
