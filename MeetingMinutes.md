@@ -285,7 +285,7 @@ Will create discard feature using the feature testing developed yesterday.
 ### Duration: 4hrs
 - Added acceptance for discard, play, score (Elias)
 - Added spec testing for discard and deployed Heroku app (Elias)
-- Wrote spec tests for draw method helped in deploying code to Heroku (Aishwarya)
+- Wrote spec tests for draw method and helped in deploying code to Heroku (Aishwarya)
 - Contributed to wiki pages and drew the database diagram (Aishwarya)
 - Worked on frontend for current room view and resolved acceptance testing problem for signup (Zeeshan)
 - Helped in resolving errors related to acceptance testing for discard and helped deploying code to heroku (Zeeshan)
