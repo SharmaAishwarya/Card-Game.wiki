@@ -10,15 +10,18 @@ For this sprint, we plan on getting these stories completed.
 # Summary
 
 ## Issues Completed
-
+- Game page was finished frontend and backend.
+- Databases added for card, hand, and rooms.
+- The front end display for the above features was provided.
 
 
 ## Problems Encountered
 - We faced issues in deciding how the data flow works at the database level since each game session will have its own deck of cards and other entities.
-- 
+- Problems were faced with a lot of conflicts while merging branches.
 ## Actions Taken
-
-
+- Pull requests need comprehensive review.
+- Commit messages need to be more comprehensive.
+- Meeting in person to resolve loopholes in code
 # Acceptance testing for the features
 
 
