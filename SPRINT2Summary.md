@@ -26,6 +26,6 @@ For this sprint, we plan on getting these stories completed.
 ![acceptance](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/FeatureTesting_sprint2.png?token=AQXGL4C6TNONBPFDRH5Y3F27YHMVQ)
 
 # Code Coverage
-![coverage](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/codeCoverage.png?token=AQXGL4ATSGKBGEZE2SJ6UMC7YHMQ2)
+![coverage](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/code_coverage_sprint2.png?token=AQXGL4HRMSF6CQ3Q6W7RZQ27YHM2M)
 
 # MVP
