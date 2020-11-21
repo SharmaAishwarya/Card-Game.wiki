@@ -23,7 +23,7 @@ For this sprint, we plan on getting these stories completed.
 - Commit messages need to be more comprehensive.
 - Meeting in person to resolve loopholes in code
 # Acceptance testing for the features
-
+![acceptance](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/FeatureTesting_sprint2.png?token=AQXGL4C6TNONBPFDRH5Y3F27YHMVQ)
 
 # Code Coverage
 ![coverage](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/codeCoverage.png?token=AQXGL4ATSGKBGEZE2SJ6UMC7YHMQ2)
