@@ -280,3 +280,14 @@ Practically nothing. Looked at Aishwarya's pull request and approved it. Fixed b
 I was having issues with implementing Room steps into my step definitions for bdd.
 ##### What will I do today
 Will create discard feature using the feature testing developed yesterday.
+
+# 11-20-2020 Zoom Meeting
+### Duration: 4hrs
+- Added acceptance for discard, play, score (Elias)
+- Added spec testing for discard and deployed Heroku app (Elias)
+- Wrote spec tests for draw method helped in deploying code to Heroku (Aishwarya)
+- Contributed to wiki pages and drew the database diagram (Aishwarya)
+- Worked on frontend for current room view and resolved acceptance testing problem for signup (Zeeshan)
+- Helped in resolving errors related to acceptance testing for discard and helped deploying code to heroku (Zeeshan)
+- Worked on front end to show players in current room and also show scores for each user (Alfredo)
+- Worked on controller method to update score for a user after getting input from him (Isha)
