@@ -29,3 +29,4 @@ For this sprint, we plan on getting these stories completed.
 ![coverage](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/code_coverage_sprint2.png?token=AQXGL4HRMSF6CQ3Q6W7RZQ27YHM2M)
 
 # MVP
+![board](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/board.png?token=AQXGL4DC22I56QLPZO225HK7YHNCG)
