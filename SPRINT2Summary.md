@@ -33,4 +33,4 @@ For this sprint, we plan on getting these stories completed.
 ![discard](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/discard_page.png?token=AQXGL4GM4TVPESXZSPLQCLS7YHNIY)
 
 # Deployed Link
-[Heroku](fall2020-team01-sprint2.herokuapp.com)
+[Heroku](https://fall2020-team01-sprint2.herokuapp.com/)
