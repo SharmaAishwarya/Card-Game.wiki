@@ -291,3 +291,12 @@ Will create discard feature using the feature testing developed yesterday.
 - Helped in resolving errors related to acceptance testing for discard and helped deploying code to heroku (Zeeshan)
 - Worked on front end to show players in current room and also show scores for each user (Alfredo)
 - Worked on controller method to update score for a user after getting input from him (Isha)
+# 11-23-2020 Conference call on What's app
+### Duration: >10 minutes
+- Discussed Roles: SCRUM master - Zeeshan, Scribe - Elias, Product Owners - Isha & Aishwarya
+
+# 11-24-2020 Zoom meeting
+### Duration: 
+- Assigned Stories: ES - Reset Game, AL - Flash cards played, AL/ZE - 3rd party aut, IS - Trade Feature
+- Sprint Retrospective
+- Went over Zeeshan's changes to front end.
