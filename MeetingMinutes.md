@@ -297,6 +297,7 @@ Will create discard feature using the feature testing developed yesterday.
 
 # 11-24-2020 Zoom meeting
 ### Duration: 
-- Assigned Stories: ES - Reset Game, AL - Flash cards played, AL/ZE - 3rd party aut, IS - Trade Feature
-- Sprint Retrospective
+- Assigned Stories:
+ES - Reset Game, AL - Flash cards played, AL/ZE - 3rd party aut, IS - Trade Feature
+- [Sprint Retrospective](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/wiki/SPRINT2Retrospective)
 - Went over Zeeshan's changes to front end.
