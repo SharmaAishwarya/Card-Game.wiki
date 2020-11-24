@@ -292,7 +292,7 @@ Will create discard feature using the feature testing developed yesterday.
 - Worked on front end to show players in current room and also show scores for each user (Alfredo)
 - Worked on controller method to update score for a user after getting input from him (Isha)
 # 11-23-2020 Conference call on What's app
-### Duration: >10 minutes
+### Duration: <10 minutes
 - Discussed Roles: SCRUM master - Zeeshan, Scribe - Elias, Product Owners - Isha & Aishwarya
 
 # 11-24-2020 Zoom meeting
