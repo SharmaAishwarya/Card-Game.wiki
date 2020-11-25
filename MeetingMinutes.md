@@ -301,3 +301,27 @@ Will create discard feature using the feature testing developed yesterday.
 ES - Reset Game, AL - Flash cards played, AL/ZE - 3rd party aut, IS - Trade Feature
 - [Sprint Retrospective](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/wiki/SPRINT2Retrospective)
 - Went over Zeeshan's changes to front end.
+
+# 11-25-2020 Zoom meeting
+### Duration: 15minutes
+- We plan on meeting next on Monday (12/30)
+- Elias
+What I did: Nothing
+Roadblocks: none
+What I plan on doing: Finishing the reset game button. Figure out problem with other acceptance tests
+- Zeeshan
+What I did: Worked on the front end to make it more stylistic 
+Roadblocks: Discovered bug in discard during meeting. Need us to look at pull request
+What I plan on doing: working on Oauth with Aishwarya/ fixing bug in front end stuff.
+- Alfredo
+What I did: Nothing
+Roadblocks:none
+What I plan on doing: Working on displaying the cards played to other players
+- Isha
+What I did: Nothing
+Roadblocks: none
+What I plan on doing: working on feature to make you be able to trade cards with other players
+- Aishwarya
+What I did: Worked w/ Zeeshan on Oauth/3rd authentication
+Roadblocks: None described
+What I plan on doing: Continuing the work w/Zeeshan with 3rd party authentication
