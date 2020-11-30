@@ -338,3 +338,40 @@ Worked w/ Zeeshan on Oauth/3rd authentication
 None described
 ### What I plan on doing: 
 Continuing the work w/Zeeshan with 3rd party authentication
+
+# 11-30-2020 Zoom meeting
+### Duration: 30 minutes
+- Elias
+### What I did: 
+Pulled updated main to finish feature that will reset the cards in the room. Then created pull request. Created new story called create/destroy deck
+### Roadblocks: none
+### What I plan on doing: 
+Adding Icons to cards instead of table. Beginning the create/destroy deck feature
+- Zeeshan
+### What I did: 
+Worked on the front end to make it more stylistic 
+### Roadblocks: 
+Discovered bug in discard during meeting. Need us to look at pull request
+### What I plan on doing: 
+working on Oauth with Aishwarya/ fixing bug in front end stuff.
+- Alfredo
+### What I did: 
+Nothing
+### Roadblocks:
+none
+### What I plan on doing: 
+Working on displaying the cards played to other players
+- Isha
+### What I did: 
+Nothing
+### Roadblocks: 
+none
+### What I plan on doing: 
+working on feature to make you be able to trade cards with other players
+- Aishwarya
+### What I did: 
+Worked w/ Zeeshan on Oauth/3rd authentication
+### Roadblocks: 
+None described
+### What I plan on doing: 
+Continuing the work w/Zeeshan with 3rd party authentication
