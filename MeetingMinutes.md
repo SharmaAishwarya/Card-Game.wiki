@@ -344,16 +344,17 @@ Continuing the work w/Zeeshan with 3rd party authentication
 - Elias
 ### What I did: 
 Pulled updated main to finish feature that will reset the cards in the room. Then created pull request. Created new story called create/destroy deck
-### Roadblocks: none
+### Roadblocks: 
+none
 ### What I plan on doing: 
 Adding Icons to cards instead of table. Beginning the create/destroy deck feature
 - Zeeshan
 ### What I did: 
-Worked on the front end to make it more stylistic 
+Completed majority of Oauth feature using Twitter and Facebook. 
 ### Roadblocks: 
-Discovered bug in discard during meeting. Need us to look at pull request
+None
 ### What I plan on doing: 
-working on Oauth with Aishwarya/ fixing bug in front end stuff.
+Pair programming w/ Aishwarya, Completing some more testing.
 - Alfredo
 ### What I did: 
 Nothing
@@ -361,17 +362,10 @@ Nothing
 none
 ### What I plan on doing: 
 Working on displaying the cards played to other players
-- Isha
-### What I did: 
-Nothing
-### Roadblocks: 
-none
-### What I plan on doing: 
-working on feature to make you be able to trade cards with other players
 - Aishwarya
 ### What I did: 
-Worked w/ Zeeshan on Oauth/3rd authentication
+Worked on the secondary authentication using email. 
 ### Roadblocks: 
-None described
+Major issues occured with database causing me to try and fix them which lead to further issues. 
 ### What I plan on doing: 
-Continuing the work w/Zeeshan with 3rd party authentication
+Attempting to resolve issues that cropped up with database
