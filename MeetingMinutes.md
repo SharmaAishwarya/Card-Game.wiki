@@ -366,6 +366,6 @@ Working on displaying the cards played to other players
 ### What I did: 
 Worked on the secondary authentication using email. 
 ### Roadblocks: 
-Major issues occured with database causing me to try and fix them which lead to further issues. 
+Major issues occurred with database in my branch causing me to try and fix them which lead to further issues. 
 ### What I plan on doing: 
 Attempting to resolve issues that cropped up with database
