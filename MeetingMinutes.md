@@ -385,7 +385,7 @@ Began work on trade feature. Started TDD and BDD and has most implementation com
 ### Alfredo
 Still researching on how to approach showing the cards played by each player. Likely will work on this more in the coming day. Running into issues where not sure how to refresh all players screens.
 
-# 12-02-2020 Teams meeting
+# 12-02-2020 Microsoft Teams meeting
 ## Duration: 30 minutes
 ### Overall
 Met to plan the next days to come and to take a screenshot. Occured after lecture
