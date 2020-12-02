@@ -384,3 +384,18 @@ Still working 3rd party authentication and validations. Fixed issues present dur
 Began work on trade feature. Started TDD and BDD and has most implementation complete. Plans on completing a pull request for her feature soon. No roadblocks.
 ### Alfredo
 Still researching on how to approach showing the cards played by each player. Likely will work on this more in the coming day. Running into issues where not sure how to refresh all players screens.
+
+# 12-02-2020 Teams meeting
+## Duration: 30 minutes
+### Overall
+Met to plan the next days to come and to take a screenshot. Occured after lecture
+### Elias
+Created PR for adding Icons to view. I plan on DRYing out code today by adding a method to the cards model that determines the apropriate filename to give to the view given a suit and rank. I also plan on pair-programming with Isha.
+### Zeeshan
+Still working on Oaut with facebook/twitter with omniauth. Still planning on working on it for next meeting. Running into issues integrating Aishwarya's branch.
+### Aishwarya
+Still working 3rd party authentication and validations. Fixed issues present during previous meeting. Probably will be doing the same thing before next meeting. Running into issues integrating Zeeshan's branch
+### Isha
+Began work on trade feature. Started TDD and BDD and has most implementation complete. Plans on completing a pull request for her feature soon. No roadblocks.
+### Alfredo
+Still researching on how to approach showing the cards played by each player. Likely will work on this more in the coming day. Running into issues where not sure how to refresh all players screens.
