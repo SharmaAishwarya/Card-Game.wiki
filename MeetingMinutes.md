@@ -396,6 +396,6 @@ Still working on Oaut with facebook/twitter with omniauth. Still planning on wor
 ### Aishwarya
 Still working 3rd party authentication and validations. Fixed issues present during previous meeting. Probably will be doing the same thing before next meeting. Running into issues integrating Zeeshan's branch
 ### Isha
-Began work on trade feature. Started TDD and BDD and has most implementation complete. Plans on completing a pull request for her feature soon. No roadblocks.
+Began work on trade feature. Started TDD and BDD and has most implementation complete. Demonstrated ideas of trade feature during meeting. Plans on completing a pull request for her feature soon. Pair programming with Elias tonight.
 ### Alfredo
 Still researching on how to approach showing the cards played by each player. Likely will work on this more in the coming day. Running into issues where not sure how to refresh all players screens.
