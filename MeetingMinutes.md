@@ -419,5 +419,6 @@ Created pull request for the function that outputs file names.
 Changed the token length to 6. Trying to change the icons to be clickable instead of checkboxes.
 ### Zeeshan
 Sign in with facebook was not working, but cleared cache and cookies then it worked. Changed the front end in the heroku app. Told us that Aiswarya is still working on email authentication.
+Aishwarya had communication with SendGrid support to extend their support to heroku which isn't working on my end.
 ### Alfredo
 Played cards table shows the username. Going to have pusher to refresh everyones page. 
