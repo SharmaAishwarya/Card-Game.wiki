@@ -410,3 +410,14 @@ Both are still fighting with omniAuth and Device. Running into issues integratin
 Pair programming w/ Elias and made good progress w/ trade feature - view, new routes, and TDD w/ controller method. Plans on trying to finish the trade feature and beginning on issue w/ selecting cards instead of checkboxes.
 ### Alfredo
 Still researching on how to approach showing the cards played by each player. Looked at Ajax refresh, but is still not 100% certain if this is the correct approach. Will likely be going to TA's to try and get things resolved.
+
+# 12-04-2020 Zoom meeting
+## Duration: 15min 
+### Elias
+Created pull request for the function that outputs file names.
+### Isha
+Changed the token length to 6. Trying to change the icons to be clickable instead of checkboxes.
+### Zeeshan
+Sign in with facebook was not working, but cleared cache and cookies then it worked. Changed the front end in the heroku app. Told us that Aiswarya is still working on email authentication.
+### Alfredo
+Played cards table shows the username. Going to have pusher to refresh everyones page. 
