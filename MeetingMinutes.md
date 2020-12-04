@@ -403,7 +403,7 @@ Still researching on how to approach showing the cards played by each player. Li
 # 12-03-2020 Zoom meeting
 ## Duration: 30 minutes
 ### Elias
-As discussed previously met with Isha for pair programming. Made good progress getting trade feature done - view, new routes, and TDD w/ controller method. Plan on finishing method to DRY out code and begin add/remove Deck feature. No roadblocks
+As discussed previously met with Isha for pair programming. Made good progress getting trade feature done - view, new routes, and TDD w/ controller method. Plan on finishing method to DRY out code and begin add/remove Deck feature.
 ### Zeeshan & Aishwarya
 Both are still fighting with omniAuth and Device. Running into issues integrating their branches. They work independently, but as soon as they attempt a merge the 2factor identification stops working. Zeeshan is planning on tending to the too large room-id issue. 
 ### Isha
