@@ -399,3 +399,14 @@ Still working 3rd party authentication and validations. Fixed issues present dur
 Began work on trade feature. Started TDD and BDD and has most implementation complete. Demonstrated ideas of trade feature during meeting. Plans on completing a pull request for her feature soon. Pair programming with Elias tonight.
 ### Alfredo
 Still researching on how to approach showing the cards played by each player. Likely will work on this more in the coming day. Running into issues where not sure how to refresh all players screens.
+
+# 12-03-2020 Zoom meeting
+## Duration: 30 minutes
+### Elias
+As discussed previously met with Isha for pair programming. Made good progress getting trade feature done - view, new routes, and TDD w/ controller method. Plan on finishing method to DRY out code and begin add/remove Deck feature. No roadblocks
+### Zeeshan & Aishwarya
+Both are still fighting with omniAuth and Device. Running into issues integrating their branches. They work independently, but as soon as they attempt a merge the 2factor identification stops working. Zeeshan is planning on tending to the too large room-id issue. 
+### Isha
+Pair programming w/ Elias and made good progress w/ trade feature - view, new routes, and TDD w/ controller method. Plans on trying to finish the trade feature and beginning on issue w/ selecting cards instead of checkboxes.
+### Alfredo
+Still researching on how to approach showing the cards played by each player. Looked at Ajax refresh, but is still not 100% certain if this is the correct approach. Will likely be going to TA's to try and get things resolved.
