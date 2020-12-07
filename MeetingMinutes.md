@@ -444,4 +444,4 @@ Created [pull request](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/pull/51)
 ### Isha
 Nothing to add. 
 ### Zeeshan & Aishwarya
-Everything is working, but cannot login with both twitter and facebook with the same email. Support team was not very helpful.
+Everything is working, but cannot login with both twitter and facebook with the same email. Also, future integration will be an issue with changes made to database on our branches (removed username)
