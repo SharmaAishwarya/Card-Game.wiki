@@ -444,4 +444,15 @@ Created [pull request](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/pull/51)
 ### Isha
 Nothing to report. Plans on working on trade feature - trying to get database queries to swap cards from one persons hand to another.  
 ### Zeeshan & Aishwarya
-Everything is working, but cannot login with both twitter and facebook with the same email. Also, future integration will be an issue with changes made to database on our branches (removed username)
+Everything is working, but cannot login with both twitter and facebook with the same email. Also, future integration will be an issue with changes made to database on our branches (removed username). 
+
+# 12-07-2020 Zoom meeting
+## Duration: 30min 
+### Overall
+Plan on integrating Aiswarya & Zeeshan's changes into main branch tommorow. 
+### Alfredo
+Merged main branch into his branch. Is beginning to integrate pusher into his newly updated branch. Planning on completing the pusher integration tongith 
+### Elias
+Nothing new to report. Plan on working on working to replace checkboxes with action listeners using javascript. Merged add deck feature during meeting.
+### Zeeshan & Aishwarya
+Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentication is functioning properly. And most tests are passing. Debugged some testing during meeting because the rails helper did not have necessary implementation for using device. Created a pull request to the development branch. made it so usernames are automatically added after email authentication.
