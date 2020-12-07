@@ -440,7 +440,7 @@ Played cards table shows the username. Going to have pusher to refresh everyones
 ### Overall
 Going to have a branch off main a branch called development to integrate 3rd party authentication
 ### Elias
-Created pull request for the add deck feature.
+Created [pull request](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/pull/51) for the add deck feature. 
 ### Isha
 Nothing to add. 
 ### Zeeshan & Aishwarya
