@@ -422,3 +422,26 @@ Sign in with facebook was not working, but cleared cache and cookies then it wor
 Aishwarya had communication with SendGrid support to extend their support to heroku which isn't working on my end.
 ### Alfredo
 Played cards table shows the username. Going to have pusher to refresh everyones page. 
+
+# 12-04-2020 Zoom meeting
+## Duration: 15min 
+### Elias
+Created pull request for the function that outputs file names.
+### Isha
+Changed the token length to 6. Trying to change the icons to be clickable instead of checkboxes.
+### Zeeshan
+Sign in with facebook was not working, but cleared cache and cookies then it worked. Changed the front end in the heroku app. Told us that Aiswarya is still working on email authentication.
+Aishwarya had communication with SendGrid support to extend their support to heroku which isn't working on my end.
+### Alfredo
+Played cards table shows the username. Going to have pusher to refresh everyones page. 
+
+# 12-06-2020 Zoom meeting
+## Duration: 15min 
+### Overall
+Going to have a branch off main a branch called development to integrate 3rd party authentication
+### Elias
+Created pull request for the add deck feature.
+### Isha
+Nothing to add. 
+### Zeeshan & Aishwarya
+Everything is working, but cannot login with both twitter and facebook with the same email. Support team was not very helpful.
