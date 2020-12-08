@@ -23,14 +23,14 @@ For this sprint, we plan on getting these stories completed.
 - Commit messages need to be more comprehensive.
 - Meeting in person to resolve loopholes in code
 # Acceptance testing for the features
-![acceptance](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/FeatureTesting_sprint2.png?token=AQXGL4C6TNONBPFDRH5Y3F27YHMVQ)
+![acceptance](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/blob/main/images/FeatureTesting_sprint2.png)
 
 # Code Coverage
-![coverage](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/code_coverage_sprint2.png?token=AQXGL4HRMSF6CQ3Q6W7RZQ27YHM2M)
+![coverage](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/blob/main/images/code_coverage_sprint2.png)
 
 # MVP
-![board](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/board.png?token=AQXGL4DC22I56QLPZO225HK7YHNCG)
-![discard](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/discard_page.png?token=AQXGL4GM4TVPESXZSPLQCLS7YHNIY)
+![board](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/blob/main/images/board.png)
+![discard](https://github.com/UIOWAjohnsonhj/Team1_SELT2020/blob/main/images/discard_page.png)
 
 # Deployed Link
 [Heroku](https://fall2020-team01-sprint2.herokuapp.com/)
