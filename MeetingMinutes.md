@@ -456,3 +456,26 @@ Merged main branch into his branch. Is beginning to integrate pusher into his ne
 Nothing new to report. Plan on working on working to replace checkboxes with action listeners using javascript. Merged add deck feature during meeting.
 ### Zeeshan & Aishwarya
 Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentication is functioning properly. And most tests are passing. Debugged some testing during meeting because the rails helper did not have necessary implementation for using device. Created a pull request to the development branch. made it so usernames are automatically added after email authentication.
+
+# 12-08-2020
+## Duration: 
+### Overall 
+- Pair programming after
+### Aishwarya
+- Pulled latest on her branch and tested both Oauth and Device.
+- Running into issues where the sessions token are not being created and stored in sessions
+- Planning on working with Zeeshan to try and finally debug it once and for all.
+### Elias
+- Pair programmed online with Isha as Navigator, completing the vast majority of the trade feature. Trained in TDD.
+- Thought of a problem - what if the user trades with a user that is not in the room. This would break the database consistancy. To fix this we need to add yet another sad path to trade feature.
+- Going to pair program with both Isha (to get sad path completed as well as the feature testing).
+### Zeesham
+- Have not worked on much from last sprint.
+- Planning on pair programming w/ Elias to try and finish up 3rd party and Oauth
+- Still having issues integrating the branches
+### Alfredo
+- Completed the vast majority of the show played cards feature. Used the pusher gem to do so.
+- Didn't run into any issues, plan on completing the rest of feature tonight, if not will bring up in in person meeting tommorow.
+### Isha
+- Pair programming online with Elias as Driver, completed most of trade feature.
+- Planning on more pair programming with Elias to finish up trade feature.
