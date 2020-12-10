@@ -457,8 +457,8 @@ Nothing new to report. Plan on working on working to replace checkboxes with act
 ### Zeeshan & Aishwarya
 Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentication is functioning properly. And most tests are passing. Debugged some testing during meeting because the rails helper did not have necessary implementation for using device. Created a pull request to the development branch. made it so usernames are automatically added after email authentication.
 
-# 12-08-2020
-## Duration: 
+# 12-08-2020 In-person meeting
+## Duration: 30min
 ### Overall 
 - Pair programming after
 ### Aishwarya
@@ -480,8 +480,8 @@ Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentica
 - Pair programming online with Elias as Driver, completed most of trade feature.
 - Planning on more pair programming with Elias to finish up trade feature.
 
-# 12-09-2020
-## Duration: 
+# 12-09-2020 Zoom meeting
+## Duration: 30min
 ### Overall 
 - Pair programming after
 ### Aishwarya
@@ -503,7 +503,7 @@ Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentica
 - Pair programming online with Elias as Driver, completed most of trade feature.
 - Planning on more pair programming with Elias to finish up trade feature.
 
-### 12-10-2020 hybrid meeting (Isha on zoom)
+# 12-10-2020 hybrid meeting (Isha on zoom)
 ## Duration: 15 minutes
 ### Alfredo
 - Completed transaction to gain access to the pusher gem. This will allow us to refresh the page automatically and display the cards played.
