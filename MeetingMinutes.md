@@ -513,6 +513,7 @@ Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentica
 - Planning on integrating the 3rd party authentication with cucumber testing. 
 ### Isha
 - Did not complete anything.
+- Was having problems running the development branch on localhost.
 - Looking into integrating a new selection system into app using javascript.
 ### Zeeshan
 - Did not complete much.
