@@ -516,4 +516,5 @@ Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentica
 - Looking into integrating a new selection system into app using javascript.
 ### Zeeshan
 - Did not complete much.
+- Having issues with nearly all rspec tests failing.
 - Going to fix Rspec testing by integrating them with devise.
