@@ -520,8 +520,8 @@ Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentica
 - Having issues with nearly all rspec tests failing.
 - Going to fix Rspec testing by integrating them with devise.
 
-### 12-10-2020
-## Duration: 
+# 12-10-2020
+## Duration: 30 minutes
 ### Overall
 - Need 3 feature tests done still: 3rd party, add deck, show user
 - spec tests to be completed 2 increase coverage: sessions controller, omniauth, user model, couple others.
@@ -540,3 +540,20 @@ Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentica
 - Created branch w/ zeeshans changes and merged to development. Began working on cucumber testing by replacing functions that don't exist.
 ### Alfredo
 - Implementing and experimenting with pusher to display messages/ played cards.
+
+# 12-11-2020
+## Duration: 20 minutes
+### Elias
+- Worked on debugging heroku testing
+- getting 401 error when trying to click buttons with capybara
+- Going to work on getting cucumber testing working
+### Zeeshan
+- Made front end changes
+### Aisharya
+- Did more testing with Rspec to try to fix broken tests
+### Isha
+- Did not accomplish much
+- Plans on finishing clickable cards tonight
+### Alfredo
+- Plans on finishing showed played cards tonight
+- running into issue with displaying card.
