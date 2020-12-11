@@ -520,7 +520,7 @@ Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentica
 - Having issues with nearly all rspec tests failing.
 - Going to fix Rspec testing by integrating them with devise.
 
-# 12-10-2020
+# 12-10-2020 Hybrid meeting
 ## Duration: 30 minutes
 ### Overall
 - Need 3 feature tests done still: 3rd party, add deck, show user
@@ -541,7 +541,7 @@ Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentica
 ### Alfredo
 - Implementing and experimenting with pusher to display messages/ played cards.
 
-# 12-11-2020
+# 12-11-2020 Zoom meeting
 ## Duration: 20 minutes
 ### Elias
 - Worked on debugging heroku testing
