@@ -519,3 +519,24 @@ Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentica
 - Did not complete much.
 - Having issues with nearly all rspec tests failing.
 - Going to fix Rspec testing by integrating them with devise.
+
+### 12-10-2020
+## Duration: 
+### Overall
+- Need 3 feature tests done still: 3rd party, add deck, show user
+- spec tests to be completed 2 increase coverage: sessions controller, omniauth, user model, couple others.
+- Finish the clickable icons
+- Complete summary
+- Need to merge development w/ main and deploy to heroku after testing debugged. 
+### Aishwarya
+- Pair programming as a navigator w/ Zeeshan.
+- Planning on increase code coverage.
+### Zeeshan
+- Fixed the rspec testing by adding a factory bot that creates a logged in user using devise controllers.
+- Paired programmed as driver with Aishwarya.
+### Isha
+- Researched the checkboxes problem
+### Elias
+- Created branch w/ zeeshans changes and merged to development. Began working on cucumber testing by replacing functions that don't exist.
+### Alfredo
+- Implementing and experimenting with pusher to display messages/ played cards.
