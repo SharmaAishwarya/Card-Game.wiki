@@ -535,7 +535,7 @@ Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentica
 - Fixed the rspec testing by adding a factory bot that creates a logged in user using devise controllers.
 - Paired programmed as driver with Aishwarya.
 ### Isha
-- Researched the checkboxes problem
+- Researched the checkboxes problem found an example that would integrate easily with application.
 ### Elias
 - Created branch w/ zeeshans changes and merged to development. Began working on cucumber testing by replacing functions that don't exist.
 ### Alfredo
