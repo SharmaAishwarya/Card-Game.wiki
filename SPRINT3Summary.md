@@ -9,6 +9,7 @@ For this sprint, we plan to focus on:
 ## Problems Encountered
 - Customer issues: session token too long and did not like the checkboxes
 - Cucumber framework is nonfunctional w/ devise
+- Rspec testing needed to be given a facelift to work w/ devise 
 ## Actions Taken
 - Assigned roles based on customer feedback, features that we had in the backlog
 - Developed familiarity with devise testing, and ruby engines that would allow for us to integrate it. 
