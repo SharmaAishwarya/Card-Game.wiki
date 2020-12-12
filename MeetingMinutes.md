@@ -557,3 +557,23 @@ Zeeshan has gotten our program to send emails via sendGrid. 3rd party Authentica
 ### Alfredo
 - Plans on finishing showed played cards tonight
 - running into issue with displaying card.
+
+# 12-12-2020 Hybrid meeting
+## Duration 30 minutes
+### Alfredo
+- Fixed bug where pusher was showing action of rooms in other rooms
+- planning on fixing broken tests and testing deployment
+- going to merge with development as well
+### Elias
+- Completed acceptance testing and added button for add_deck
+- Fixed bug in reset_room where it was deleting all the decks
+- planning on creating a PR for my changes and doing front end stuff/ helping with finishing touches
+### Zeeshan
+- pair programming with Aishwarya, completed fixing rspecs
+- going to try and fix issue with Alfredo's branch where images were not showing up in table.
+### Isha
+- Attempting to get the images to be clickable
+- Wasn't able to get it working
+### Aishwarya
+- pair programming with Zeeshan, got code coverage to 100%
+- going to try and make card clickable.
