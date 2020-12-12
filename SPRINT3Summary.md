@@ -12,6 +12,9 @@ For this sprint, we plan to focus on:
 ## Actions Taken
 - Assigned roles based on customer feedback, features that we had in the backlog
 - Developed familiarity with devise testing, and ruby engines that would allow for us to integrate it. 
+- Created seperate branch for majority of feature testing
+- Conceived and implemented integration testing for Devise
+- Changed Rspec tests to implement Devise macros
 # Acceptance testing for the features
 
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Add_Deck_feature.png?token=AQXGL4EX5JZ24YEL2EVZLFS73WUFQ)
