@@ -16,7 +16,7 @@ For this sprint, we plan to focus on:
 
 
 # Code Coverage
-[](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Add_Deck_feature.png?token=AQXGL4EX5JZ24YEL2EVZLFS73WUFQ)
-[](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Reset_feature.png?token=AQXGL4FW6K46CXNDWKKYPV273WUGM)
-[](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Trade_feature.png?token=AQXGL4HMJEQY6Q372DT6MZK73WULY)
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Add_Deck_feature.png?token=AQXGL4EX5JZ24YEL2EVZLFS73WUFQ)
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Reset_feature.png?token=AQXGL4FW6K46CXNDWKKYPV273WUGM)
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Trade_feature.png?token=AQXGL4HMJEQY6Q372DT6MZK73WULY)
 # MVP
