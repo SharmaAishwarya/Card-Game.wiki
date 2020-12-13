@@ -11,6 +11,7 @@
 ## What should we stop?
 - Stop procrastinating with small details and have a perfect code since the start.
 
+
 ## Shout out to our team.
 - Everyone in the team put in tremendous efforts to make this project work and it was really nice to see such a team come together where everyone worked their hardest on their stories.
 
