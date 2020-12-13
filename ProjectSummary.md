@@ -14,6 +14,8 @@ The web application will not implement any rules but simply allow the customer w
 The Customer does not want any type of rules for any particular card game implemented. The website should have a simulated deck, piles, and players. It will have a database that persists data related to the players. It can be thought of as an inventory-management system with cards where resources can be distributed to all the participants/players.
 
 ## Features
+Many more features related to the application were added. More like adding more decks to a game, more players could be added, a user/player can log in using Facebook, Twitter, and also using our own signup page.
+
 ### Cards
 - Deck: Our application will provide a standard deck of 52 cards.1 deck of standard playing cards number 52, 2 decks Table = {:suites=> :faceCard=> :number=>}
 - Piles: We will have a shared discard pile and draw pile or shared draw pile or a discard stack.
@@ -29,7 +31,7 @@ The Customer does not want any type of rules for any particular card game implem
 - Deal: This will be a way for the dealer to distribute cards.
 - Actions: These actions will help Draw/Discard cards - Players can put/grab from sink piles
 - Trades: Players can communicate (send invites to players)/ swap cards according to rules
-- Turns: A player can make moves during rounds which end when each player has made an action (Draw/discard) etc.
+- Turns: A player can make moves during rounds which end when each player has made an action (Play/Draw/discard) etc.
 - Pass: Players can choose to pass their turn (counts as actions)
 - Constraints on hand: how many cards the player can have at any given time
 
