@@ -19,7 +19,8 @@ For this sprint, we plan to focus on:
 - This feature was an enhancement to our application and was worked upon by Elias.
 6. Showing player cards and who played them.
 - This feature was implemented by Alfredo and he worked all sprint with various new gems like ``` gem gon ``` and ``` gem factory-bot```
-- 
+- With this story incurring research and time Alfredo came up with new ideas and worked upon it with javascript, Pusher api and rails and integrated everything beautifully.
+- He also added a confirm option which makes sure a user notices that 
 5. Testing.
 ## Issues Completed
 
