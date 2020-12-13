@@ -2,6 +2,7 @@
 ## Aishwarya
 - This time around I think everyone completed their work on time.
 - Major implementation for third-party authentication, pusher, reset the game, trade feature, and others went really well.
+- Pair programming was definitely a big help.
 ## Isha
 - The work was completed on time.
 - Pair programming was really positive for every sprint.
