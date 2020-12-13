@@ -59,6 +59,9 @@
 - Great teamwork by everyone in the team, helped everyone and put the hardest effort in each story.
 ## Alfredo
 - Team was amazing, we all worked together whenever we needed to complete the project.
+## Zeeshan
+-
+-
 # Thoughts
 ## Aishwarya
 - This course really brought out the best in all of us and we bonded like a team over the project so shout out to the whole team to make that work.
