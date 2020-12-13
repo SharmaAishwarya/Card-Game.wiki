@@ -22,12 +22,26 @@ For this sprint, we plan to focus on:
 - With this story incurring research and time Alfredo came up with new ideas and worked upon it with javascript, Pusher api and rails and integrated everything beautifully.
 - He also added a confirm option which makes sure a user notices that 
 5. Testing.
+- We made a pact to test our application rigorously so as to test all the parts of our application.
 ## Issues Completed
+With the issues listed above most of them were completed before we finished our sprint.
+
+1. Third party auth was completed.
+2. Add Decks was completed.
+3. Trade feature was completed.
+4. Testing was completed
+5. Showing player cards and who played them was completed.
+6. Reset room feature was completed.
+7. We also enhanced the frontend.
 
 ## Problems Encountered
 - Customer issues: session token too long and did not like the checkboxes
 - Cucumber framework is nonfunctional w/ devise
 - Rspec testing needed to be given a facelift to work w/ devise 
+- Problems were encountered while deploying a third-party application to Heroku due to problems with facebook integrating with our application and being in dev mode.
+- We also faced issues with converting each card as a checkbox.
+- Image load issue with card issues.
+- We faced issues with 
 ## Actions Taken
 - Assigned roles based on customer feedback, features that we had in the backlog
 - Developed familiarity with devise testing, and ruby engines that would allow for us to integrate it. 
