@@ -2,7 +2,6 @@
 ## Aishwarya
 - This time around I think everyone completed their work on time.
 - Major implementation for third-party authentication, pusher, reset the game, trade feature, and others went really well.
-- Pair programming was definitely a big help.
 ## Isha
 - The work was completed on time.
 - Pair programming was really positive for every sprint.
@@ -14,8 +13,8 @@
 - I thought that we did a really good job pair programming.
 - Did a good job debugging our previous code.
 ## Zeeshan
-- 
--
+- Pair programming went really well. We helped each other in resolving problems that we faced on the way
+- Did a good job in implementing all the features as required
 # What should we continue doing?
 ## Aishwarya
 - Continue taking up challenging stories for personal and product growth. Keeping in mind these functions help and align with customers' idea of the product.
@@ -33,8 +32,8 @@
 - Small commits, helped a few times with the ability to revert back to an earlier commit
 
 ## Zeeshan
--
--
+- Keep in full co-operation with the team and help each other in the blockers we face on the way
+- Work on improving performance of our app and use best practice to improve user experience as well as data-integrity 
 # What should we stop?
 ## Aishwarya
 - Stop procrastinating with small details and have a perfect code since the start.
@@ -50,8 +49,7 @@
 ## Alfredo
 - Creating big features, maybe we could break down some features some more.
 ## Zeeshan
--
--
+- Be better on communication with the team and inform each other about the blockers
 
 # Shout out to our team.
 ## Aishwarya
@@ -61,8 +59,8 @@
 ## Alfredo
 - Team was amazing, we all worked together whenever we needed to complete the project.
 ## Zeeshan
--
--
+- Great teamwork by everyone. We really used each other's skills to figure out the blockers in the team
+
 # Thoughts
 ## Aishwarya
 - This course really brought out the best in all of us and we bonded like a team over the project so shout out to the whole team to make that work.
@@ -73,5 +71,4 @@
 ## Elias
 - Fantastic job to everyone. We worked till the end making things work. I never would have learned half of what I did without all of your efforts. Thank you!
 ## Zeeshan
--
--
+- We worked till the end and polished the product to our best. The teamwork was really impressive and the skills that we learned in this course would surely help us in our professional life
