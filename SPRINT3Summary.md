@@ -1,6 +1,9 @@
 # Summary
 For this sprint, we plan to focus on:
 1. Third-party authentication.
+- Focused on enhancing our web application to allow users to login with facebook and twitter while also having logging in through our website as an option.
+- We used ``` gem omniauth-facebook ``` and ``` gem omniauth-twitter ``` along side ``` gem devise ``` to configure and use these two platforms.
+- This story was chased by Aishwarya and Zeeshan. It also incurred a lot of research and pair programming from the team to work on it.
 2. reset the room.
 3. Enhancing UI.
 4. Testing.
