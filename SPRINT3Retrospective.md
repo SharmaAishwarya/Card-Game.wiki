@@ -32,7 +32,8 @@
 - Small commits, helped a few times with the ability to revert back to an earlier commit
 
 ## Zeeshan
-
+-
+-
 # What should we stop?
 ## Aishwarya
 - Stop procrastinating with small details and have a perfect code since the start.
@@ -67,3 +68,6 @@
 - This team project was very helpful with learning how to work with many other people to complete a big project
 ## Elias
 - Fantastic job to everyone. We worked till the end making things work. I never would have learned half of what I did without all of your efforts. Thank you!
+## Zeeshan
+-
+-
