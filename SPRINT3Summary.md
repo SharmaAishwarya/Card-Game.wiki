@@ -43,15 +43,20 @@ With the issues listed above most of them were completed before we finished our 
 - Image load issue with card issues.
 - We faced issues with 
 ## Actions Taken
+
 - Assigned roles based on customer feedback, features that we had in the backlog
 - Developed familiarity with devise testing, and ruby engines that would allow for us to integrate it. 
 - Created seperate branch for majority of feature testing
 - Conceived and implemented integration testing for Devise
 - Changed Rspec tests to implement Devise macros
+
 # Acceptance testing for the features
 
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Add_Deck_feature.png?token=AQXGL4EX5JZ24YEL2EVZLFS73WUFQ)
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Reset_feature.png?token=AQXGL4FW6K46CXNDWKKYPV273WUGM)
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Trade_feature.png?token=AQXGL4HMJEQY6Q372DT6MZK73WULY)
 # Code Coverage
+
+
 # MVP
+
