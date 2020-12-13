@@ -15,12 +15,14 @@
 - Stop procrastinating with small details and have a perfect code since the start.
 
 ## Isha
-
+- Stop procrastinating and perfect code since the beginning.
 
 # Shout out to our team.
 - Everyone in the team put in tremendous efforts to make this project work and it was really nice to see such a team come together where everyone worked their hardest on their stories.
 ## Isha
+- Great teamwork by everyone in the team, helped everyone and put the hardest effort in each story.
 
 # Thoughts
 - This course really brought out the best in all of us and we bonded like a team over the project so shout out to the whole team to make that work.
 ## Isha
+- Great team and all the bonding even-though most of it was on zoom felt like we were in the same room working together.
