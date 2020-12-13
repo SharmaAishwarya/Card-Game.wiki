@@ -1,6 +1,10 @@
-## What went well?
+# What went well?
 - This time around I think everyone completed their work on time.
 - Major implementation for third-party authentication, pusher, reset the game, trade feature, and others went really well.
+## Isha
+- The work was completed on time.
+- Pair programming was really positive for every sprint.
+- PR use really improved and merge conflicts were solved beforehand making things easier.
 ## What should we continue doing?
 
 - Continue taking up challenging stories for personal and product growth. Keeping in mind these functions help and align with customers' idea of the product.
