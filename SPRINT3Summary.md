@@ -1,12 +1,26 @@
 # Summary
 For this sprint, we plan to focus on:
 1. Third-party authentication.
-- Focused on enhancing our web application to allow users to login with facebook and twitter while also having logging in through our website as an option.
+- Focused on enhancing our web application to allow users to login with Facebook and Twitter while also having to log in through our website as an option.
 - We used ``` gem omniauth-facebook ``` and ``` gem omniauth-twitter ``` along side ``` gem devise ``` to configure and use these two platforms.
 - This story was chased by Aishwarya and Zeeshan. It also incurred a lot of research and pair programming from the team to work on it.
-2. reset the room.
+2. Reset the room.
+- Although looks like a mini-feature for our application. The reset feature is an enhancement that allows a user to reset a game while playing and after a game is finished.
+- It was done by Elias and was completed in the first half of the sprint along with testing.
 3. Enhancing UI.
-4. Testing.
+- This was done by Zeeshan and helped push the quality of our application perceived by the end-user.
+- He used bootstrap to work along with HTML and CSS.
+4. Trade Feature 
+- This was implemented by Isha.
+- This feature allows a user/player to trade cards amongst themselves so that they can set the rules of the games themselves.
+- It was also pair programmed on by Isha and Elias to figure out some complexities within the story.
+5. Add Deck
+- By realizing that our users might need to add more decks to play with their other teammates we added a facility to add more decks to a game.
+- This feature was an enhancement to our application and was worked upon by Elias.
+6. Showing player cards and who played them.
+- This feature was implemented by Alfredo and he worked all sprint with various new gems like ``` gem gon ``` and ``` gem factory-bot```
+- 
+5. Testing.
 ## Issues Completed
 
 ## Problems Encountered
