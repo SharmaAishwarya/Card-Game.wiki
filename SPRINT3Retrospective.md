@@ -7,7 +7,7 @@
 - PR use really improved and merge conflicts were solved beforehand making things easier.
 ## Alfredo
 - Everybody was willing to help at any point of the sprint
-- We worked together to implement many of the features this spring
+- We worked together to implement many of the features this sprint
 
 # What should we continue doing?
 - Continue taking up challenging stories for personal and product growth. Keeping in mind these functions help and align with customers' idea of the product.
@@ -33,8 +33,11 @@
 - Everyone in the team put in tremendous efforts to make this project work and it was really nice to see such a team come together where everyone worked their hardest on their stories.
 ## Isha
 - Great teamwork by everyone in the team, helped everyone and put the hardest effort in each story.
-
+## Alfredo
+- Team was amazing, we all worked together whenever we needed to complete the project.
 # Thoughts
 - This course really brought out the best in all of us and we bonded like a team over the project so shout out to the whole team to make that work.
 ## Isha
 - Great team and all the bonding even-though most of it was on zoom felt like we were in the same room working together.
+## Alfredo
+- This team project was very helpful with learning how to work with many other people to complete a big project
