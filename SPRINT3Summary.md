@@ -52,11 +52,17 @@ With the issues listed above most of them were completed before we finished our 
 
 # Acceptance testing for the features
 
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Add_Deck_feature.png?token=AQXGL4EX5JZ24YEL2EVZLFS73WUFQ)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Reset_feature.png?token=AQXGL4FW6K46CXNDWKKYPV273WUGM)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/AcceptanceTesting/images/Trade_feature.png?token=AQXGL4HMJEQY6Q372DT6MZK73WULY)
+![]()
+![]()
+![]()
 # Code Coverage
-
+![]()
 
 # MVP
-
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
