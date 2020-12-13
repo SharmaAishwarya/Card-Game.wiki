@@ -59,10 +59,10 @@ With the issues listed above most of them were completed before we finished our 
 ![]()
 
 # MVP
-![]()
-![]()
-![]()
-![]()
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/signup-form.png?token=AQXGL4AXKIA335QHB473UDK734CRS)
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/email-confirmation.png?token=AQXGL4DZPQXEGXMF4UL4H7C734CXY)
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/email-confirmed.png?token=AQXGL4GGV6MKICZW7EYXMOS734CXI)
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/room-index.png?token=AQXGL4APENXFN7EQMVW7OHC734CTW)
 ![]()
 ![]()
 ![]()
