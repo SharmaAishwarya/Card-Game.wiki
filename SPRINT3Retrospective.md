@@ -1,1 +1,14 @@
-retro
+## What went well?
+- This time around I think everyone completed their work on time.
+- Major implementation for third-party authentication, pusher, reset the game, trade feature, and others went really well.
+## What should we continue doing?
+
+- Continue taking up challenging stories for personal and product growth. Keeping in mind these functions help and align with customers' idea of the product.
+## What should we stop?
+- Stop procrastinating with small details and have a perfect code since the start.
+
+## Shout out to our team.
+- Everyone in the team put in tremendous efforts to make this project work and it was really nice to see such a team come together where everyone worked their hardest on their stories.
+
+## Thoughts
+- This course really brought out the best in all of us and we bonded like a team over the project so shout out to the whole team to make that work.
