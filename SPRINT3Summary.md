@@ -52,9 +52,9 @@ With the issues listed above most of them were completed before we finished our 
 
 # Acceptance testing for the features
 
-![]()
-![]()
-![]()
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/Add_Deck_feature.png?token=AQXGL4EZOBJ4SSODKUSDEGS734CIY)
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/Reset_feature.png?token=AQXGL4DM3HBDUDMLCCADFSS734CJS)
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/Trade_feature.png?token=AQXGL4G4NEDYA3RK2IJNYX2734CL2)
 # Code Coverage
 ![]()
 
