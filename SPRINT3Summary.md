@@ -56,7 +56,7 @@ With the issues listed above most of them were completed before we finished our 
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/Reset_feature.png?token=AQXGL4DM3HBDUDMLCCADFSS734CJS)
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/Trade_feature.png?token=AQXGL4G4NEDYA3RK2IJNYX2734CL2)
 # Code Coverage
-![]()
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/codeCoverage-sp3.png?token=AQXGL4ECWSKODG6Y5VYGALC734C3K)
 
 # MVP
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/signup-form.png?token=AQXGL4AXKIA335QHB473UDK734CRS)
@@ -67,4 +67,3 @@ With the issues listed above most of them were completed before we finished our 
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/room-show.png?token=AQXGL4HAL7UI7ZFPD6AREDS734CS6)
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/pusher-popup.png?token=AQXGL4HUVY2V4VQGNLJFIRC734CU6)
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/trade-feature.png?token=AQXGL4G3QANZPUU3CK5ZNU2734CRC)
-![]()
