@@ -65,4 +65,6 @@ With the issues listed above most of them were completed before we finished our 
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/room-index.png?token=AQXGL4APENXFN7EQMVW7OHC734CTW)
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/create-room.png?token=AQXGL4GV36AK6JNRHTRGDWS734C2I)
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/room-show.png?token=AQXGL4HAL7UI7ZFPD6AREDS734CS6)
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/pusher-popup.png?token=AQXGL4HUVY2V4VQGNLJFIRC734CU6)
+![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/trade-feature.png?token=AQXGL4G3QANZPUU3CK5ZNU2734CRC)
 ![]()
