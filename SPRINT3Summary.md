@@ -52,20 +52,20 @@ With the issues listed above most of them were completed before we finished our 
 
 # Acceptance testing for the features
 
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/Add_Deck_feature.png?token=AQXGL4EZOBJ4SSODKUSDEGS734CIY)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/Reset_feature.png?token=AQXGL4DM3HBDUDMLCCADFSS734CJS)
+![Final acceptance test](https://github.com/SharmaAishwarya/Card-Game/blob/main/images/Reset_feature.png)
+![](https://github.com/SharmaAishwarya/Card-Game/blob/main/images/Trade_feature.png)
 ![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/Trade_feature.png?token=AQXGL4G4NEDYA3RK2IJNYX2734CL2)
 # Code Coverage
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/codeCoverage-sp3.png?token=AQXGL4ECWSKODG6Y5VYGALC734C3K)
+![](https://github.com/SharmaAishwarya/Card-Game/blob/main/images/codeCoverage-sp3.png)
 
 # MVP
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/signup-form.png?token=AQXGL4AXKIA335QHB473UDK734CRS)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/email-confirmation.png?token=AQXGL4DZPQXEGXMF4UL4H7C734CXY)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/email-confirmed.png?token=AQXGL4GGV6MKICZW7EYXMOS734CXI)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/room-index.png?token=AQXGL4APENXFN7EQMVW7OHC734CTW)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/create-room.png?token=AQXGL4GV36AK6JNRHTRGDWS734C2I)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/room-show.png?token=AQXGL4HAL7UI7ZFPD6AREDS734CS6)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/pusher-popup.png?token=AQXGL4HUVY2V4VQGNLJFIRC734CU6)
-![](https://raw.githubusercontent.com/UIOWAjohnsonhj/Team1_SELT2020/main/images/trade-feature.png?token=AQXGL4G3QANZPUU3CK5ZNU2734CRC)
+![](https://github.com/SharmaAishwarya/Card-Game/blob/main/images/signup-form.png)
+![](https://github.com/SharmaAishwarya/Card-Game/blob/main/images/email-confirmation.png)
+![](https://github.com/SharmaAishwarya/Card-Game/blob/main/images/email-confirmed.png)
+![](https://github.com/SharmaAishwarya/Card-Game/blob/main/images/room-index.png)
+![](https://github.com/SharmaAishwarya/Card-Game/blob/main/images/create-room.png)
+![](https://github.com/SharmaAishwarya/Card-Game/blob/main/images/room-show.png)
+![](https://github.com/SharmaAishwarya/Card-Game/blob/main/images/pusher-popup.png)
+![](https://github.com/SharmaAishwarya/Card-Game/blob/main/images/trade-feature.png)
 # Heroku app
 [heroku app](https://fall2020-team01-sprint3.herokuapp.com/)
